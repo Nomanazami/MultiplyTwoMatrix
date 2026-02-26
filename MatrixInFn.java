@@ -1,3 +1,6 @@
+// This program multiplies two matrices A and B, and stores the result in matrix d In Function.
+// [[2,1,9], [6,2,4]] x [[5,0,5], [7,1,6], [6,3,7]]
+
 import java.util.*;
 
 
